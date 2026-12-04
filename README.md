@@ -94,10 +94,12 @@ Publish the website in the given URL.
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-04 091626.png>)
-![alt text](<Screenshot 2026-12-04 091659.png>)
-![alt text](<Screenshot 2026-12-04 091726.png>)
-![alt text](<Screenshot 2026-12-04 091754.png>)
+
+<img width="1915" height="961" alt="Screenshot 2026-12-04 091626" src="https://github.com/user-attachments/assets/c2061e0b-4643-49fe-a1c1-0bf8d5403b44" />
+<img width="1902" height="955" alt="Screenshot 2026-12-04 091659" src="https://github.com/user-attachments/assets/10a77f9a-4a39-4b0f-a6db-db4e8c87c416" />
+<img width="1886" height="960" alt="Screenshot 2026-12-04 091726" src="https://github.com/user-attachments/assets/5414d86e-4818-4f5c-9437-9ed5599b999b" />
+<img width="1912" height="962" alt="Screenshot 2026-12-04 091754" src="https://github.com/user-attachments/assets/1f60b330-35d8-4731-974a-a308b4079ac4" />
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
